@@ -1,0 +1,6 @@
+MYSQL_CONFIG = {
+    'host': 'localhost',
+    'user': 'root',
+    'password': 'YOUR_PASSWORD_HERE',
+    'database': 'HospitalManagementSystem'
+}

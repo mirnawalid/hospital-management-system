@@ -1,0 +1,20 @@
+# ── Python cache ──
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ── Virtual environments ──
+venv/
+env/
+.env
+
+# ── OS junk ──
+.DS_Store
+Thumbs.db
+
+# ── Logs ──
+*.log
+
+# ── Report documents (contain team info) ──
+*.pdf
+*.docx
